@@ -1,0 +1,95 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-align: center;
+    background: #172b16;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    padding: 15px;
+}
+
+#game {
+    width: 320px;
+    height: 500px;
+    background: linear-gradient(#5b8c42, #284c20);
+    border: 5px solid #a87935;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#score {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    z-index: 5;
+}
+
+#player {
+    position: absolute;
+    bottom: 25px;
+    left: 135px;
+    font-size: 45px;
+    z-index: 3;
+    transition: left 0.15s;
+}
+
+#obstacle {
+    position: absolute;
+    top: -60px;
+    left: 135px;
+    font-size: 40px;
+}
+
+#obstacle::after {
+    content: "🪨";
+}
+
+#coin {
+    position: absolute;
+    top: -150px;
+    left: 140px;
+    font-size: 30px;
+}
+
+.controls {
+    margin: 15px;
+}
+
+.controls button {
+    padding: 15px;
+    margin: 5px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background: orange;
+}
+
+#gameOver {
+    display: none;
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    z-index: 10;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#gameOver button {
+    padding: 12px 25px;
+    background: orange;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+}
